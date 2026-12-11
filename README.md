@@ -1,85 +1,30 @@
-# PasswordGeneratorAndAnalyzer
-# 🛡️ CyberSecurity Suite: Password Analyzer & Generator
+# Password Generator & Analyzer
 
-An advanced, client-side web application designed for ethical hacking and password security assessment. Built with a modern **Cyberpunk UI**, it allows users to evaluate password strength with simulated brute-force cracking speeds and securely generate robust passwords.
+Check how strong a password is, see how long it would survive a cracking attempt, and generate a new one. Everything runs in your browser, nothing is sent anywhere.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-00ff88?style=for-the-badge&logo=rocket)]((https://shakra000.github.io/PasswordGeneratorAndAnalyzer/))
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![Live demo](https://img.shields.io/badge/Live-Demo-00ff88?style=for-the-badge&logo=rocket)](https://shakra000.github.io/PasswordGeneratorAndAnalyzer/)
 
----
+## What it does
 
-## ✨ Features
+- **Analyzer:** scores a password as you type and shows the estimated time to crack it on a normal CPU, on a high-end GPU and on a rough quantum estimate.
+- **Generator:** builds a 16-character password with upper case, lower case, numbers and symbols.
+- **One-click copy** with a short confirmation on screen.
+- **Cyberpunk interface:** matrix rain, glowing particles, no page reloads.
 
-* **Password Strength Analyzer:** 
-  * Real-time security scoring and visual progress meters.
-  * **Simulated Crack Time Estimation:** Calculates estimated time to crack passwords across different hardware architectures:
-    * Standard CPU (Single Thread)
-    * High-end GPU Rigs (e.g., RTX 4090)
-    * Quantum Computing Estimation
-* **Secure Password Generator:**
-  * Generates robust 16-character passwords based on custom user input seeds.
-  * Automatic inclusion of special characters, numbers, uppercase, and lowercase letters.
-* **One-Click Copy:** Instant clipboard integration with feedback animations.
-* **Cyberpunk Aesthetic:** Immersive dark UI featuring animated background rain and glowing particle effects.
+## Run it locally
 
----
-
-## 🌐 Live Preview
-
-You can test the live application directly in your browser:
-👉 **[View Live Demo](https://shakra000.github.io/PasswordGeneratorAndAnalyzer/)**
-
----
-
-## 🛠️ Getting Started Locally
-
-To run this project locally on your machine, follow these simple steps:
-
-1. Clone the repository:
-   ```bash
-   git clone [https://shakra000.github.io/PasswordGeneratorAndAnalyzer/]
-
-```
-
-2. Navigate to the project directory:
 ```bash
-cd PasswordStrength
-
+git clone https://github.com/shakra000/PasswordGeneratorAndAnalyzer.git
+cd PasswordGeneratorAndAnalyzer
 ```
 
+Then open `index.html` in any modern browser. No install, no build step.
 
-3. Open `index.html` in your favorite web browser.
+## Built with
 
----
+HTML, CSS and vanilla JavaScript. No dependencies.
 
-## 📬 Commercial License & Contact
+## Author
 
-Interested in acquiring the full commercial license, custom security integration, or collaborating on a project?
-
-## 🛒 Purchase & Contact
-
-* ✉️ **Direct Inquiries:** [majidayehyashakra@gmail.com](mailto:majidayehyashakra@gmail.com)
-
----
-
-## 👩‍💻 Author
-
-Majida Shakra
-
-* **GitHub:** [@shakra000](https://github.com/shakra000)
-* **Specialization:** Financial Engineering, Data Analytics & Cybersecurity
-
----
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](https://www.google.com/search?q=LICENSE).
-
-
-```
-
-To run this project locally on your machine, follow these simple steps:
-
-1. Clone the repository:
-   ```bash
-   git clone (https://shakra000.github.io/PasswordGeneratorAndAnalyzer/)
+Majida Shakra, [github.com/shakra000](https://github.com/shakra000)
+Blog: [shakrama.blogspot.com](https://shakrama.blogspot.com)
